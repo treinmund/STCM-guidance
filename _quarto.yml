@@ -1,0 +1,43 @@
+project:
+  type: book
+
+book:
+  title: "Sociotechnical Challenge Modelling"
+  subtitle: "Design Method Guidance"
+  author: "Tyler Reinmund"
+  date: last-modified
+  date-format: long
+  chapters:
+    - index.qmd
+    - materials.qmd
+    - background.qmd
+    - guidance.qmd
+    #- references.qmd
+  favicon: images/method-logo.svg
+  downloads: pdf
+  sidebar:
+    style: "docked"
+    logo: images/method-logo.svg
+
+bibliography: references.bib
+
+highlight-style: pygments
+
+format:
+  html:
+    theme:
+    - cosmo
+    - gfonts/css/poppins.css
+    number-sections: false
+    mainfont: "Poppins"
+    link-external-newwindow: true
+    link-external-icon: true
+  pdf:
+    documentclass: scrreport
+    number-sections: false
+    toc: true
+    toc-title: Contents
+    colorlinks: true
+
+editor: visual
+

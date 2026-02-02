@@ -1,0 +1,36 @@
+# Materials {#materials}
+
+This page presents the materials required to perform sociotechnical challenge modelling.
+
+## Sociotechnical Challenge Cards
+
+The sociotechnical challenge cards are used to identify potential challenges that may arise when developing and deploying a machine learning tool in a health and social care setting. The cards are available to download at the following link:
+
+-   {{< fa file-pdf >}} [Sociotechnical Challenge Cards (Printable)](assets/Sociotechnical-Challenge-Cards-(Printable).pdf)
+-   {{< fa file >}} [Sociotechnical Challenge Cards (Figma)](assets/Sociotechnical-Challenge-Cards.fig)
+
+## Countermeasure Planning Worksheets
+
+The countermeasure planning worksheet is used to generate an actionable mitigation plan to address the identified sociotechnical challenges. The worksheets are available to download at the following link:
+
+-   {{< fa file-powerpoint >}} [Worksheet download (PowerPoint)](assets/SCTM-Countermeasure-Worksheets.pptx)
+
+## Facilitator Guide
+
+The facilitator guide provides detailed instructions on how to conduct the sociotechnical challenge modelling workshop. The guide is available to download at the following link:
+
+-   {{< fa file-pdf >}} [Facilitator Guide (PDF)](assets/SCTM-Facilitator-Guide.pdf)
+-   {{< fa file-word >}} [Facilitator Guide (Word)](assets/SCTM-Facilitator-Guide.docx)
+-   {{< fa file >}} [Facilitator Guide (Markdown)](assets/SCTM-Facilitator-Guide.md)
+
+## Sociotechnical Challenge Modelling Workbook
+
+The sociotechnical challenge modelling workbook is used to document the challenges identified and the countermeasures prioritised during the workshop. The workbook is available at the following link:
+
+-   {{< fa file-excel >}} [Worksheet download (Excel)](assets/SCTM-Workbook.xlsx)
+
+## Sociotechnical Challenge Modelling Presentation
+
+The sociotechnical challenge modelling presentation provides a template to document the challenges identified and the countermeasures prioritised during the workshop. The presentation is available to download at the following link:
+
+-   {{< fa file-powerpoint >}} [Presentation (PowerPoint)](assets/SCTM-Workshop-Summary.pptx)

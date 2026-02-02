@@ -1,0 +1,192 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Sociotechnical Challenge Modelling",
+    "section": "",
+    "text": "Introduction\nSociotechnical challenge modelling is a co-design method for teams who plan to implement machine learning-enabled tools (ML tools) into health and social care pathways. It allows teams to anticipate how sociotechnical challenges may occur within their projects.\nSociotechnical challenge modelling allows teams to answer two questions:\nThis document provides guidance on how to use sociotechnical challenge modelling to anticipate and address sociotechnical challenges.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#interested-to-learn-more",
+    "href": "index.html#interested-to-learn-more",
+    "title": "Sociotechnical Challenge Modelling",
+    "section": "Interested to learn more?",
+    "text": "Interested to learn more?\n Read the research:\nTyler Reinmund, Lars Kunze, and Marina Denise Jirotka 2026. Sociotechnical Challenge Modeling: A Design Method for Responsible AI in Healthcare and Social Welfare. In Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems (CHI ’26), April 13– 17, 2026, Barcelona, Spain. ACM, New York, NY, USA, 20 pages. https://doi.org/10.1145/3772318.3790547\nTyler Reinmund, Lars Kunze, and Marina Jirotka. 2026. Sociotechnical Challenges of Machine Learning in Healthcare and Social Welfare. arXiv:2601.11417 [Preprint]. https://arxiv.org/abs/2601.11417\n Contact us: tyler.reinmund@jesus.ox.ac.uk",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#cite-this-document",
+    "href": "index.html#cite-this-document",
+    "title": "Sociotechnical Challenge Modelling",
+    "section": "Cite this document:",
+    "text": "Cite this document:\nReinmund, Tyler. 2024. Sociotechnical Challenge Modelling. https://treinmund.quarto.pub/sociotechnical-challenge-modelling/",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "materials.html",
+    "href": "materials.html",
+    "title": "Materials",
+    "section": "",
+    "text": "Sociotechnical Challenge Cards\nThe sociotechnical challenge cards are used to identify potential challenges that may arise when developing and deploying a machine learning tool in a health and social care setting. The cards are available to download at the following link:",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Materials</span>"
+    ]
+  },
+  {
+    "objectID": "materials.html#sociotechnical-challenge-cards",
+    "href": "materials.html#sociotechnical-challenge-cards",
+    "title": "Materials",
+    "section": "",
+    "text": "Sociotechnical Challenge Cards (Printable)\n Sociotechnical Challenge Cards (Figma)",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Materials</span>"
+    ]
+  },
+  {
+    "objectID": "materials.html#countermeasure-planning-worksheets",
+    "href": "materials.html#countermeasure-planning-worksheets",
+    "title": "Materials",
+    "section": "Countermeasure Planning Worksheets",
+    "text": "Countermeasure Planning Worksheets\nThe countermeasure planning worksheet is used to generate an actionable mitigation plan to address the identified sociotechnical challenges. The worksheets are available to download at the following link:\n\n Worksheet download (PowerPoint)",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Materials</span>"
+    ]
+  },
+  {
+    "objectID": "materials.html#facilitator-guide",
+    "href": "materials.html#facilitator-guide",
+    "title": "Materials",
+    "section": "Facilitator Guide",
+    "text": "Facilitator Guide\nThe facilitator guide provides detailed instructions on how to conduct the sociotechnical challenge modelling workshop. The guide is available to download at the following link:\n\n Facilitator Guide (PDF)\n Facilitator Guide (Word)\n Facilitator Guide (Markdown)",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Materials</span>"
+    ]
+  },
+  {
+    "objectID": "materials.html#sociotechnical-challenge-modelling-workbook",
+    "href": "materials.html#sociotechnical-challenge-modelling-workbook",
+    "title": "Materials",
+    "section": "Sociotechnical Challenge Modelling Workbook",
+    "text": "Sociotechnical Challenge Modelling Workbook\nThe sociotechnical challenge modelling workbook is used to document the challenges identified and the countermeasures prioritised during the workshop. The workbook is available at the following link:\n\n Worksheet download (Excel)",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Materials</span>"
+    ]
+  },
+  {
+    "objectID": "materials.html#sociotechnical-challenge-modelling-presentation",
+    "href": "materials.html#sociotechnical-challenge-modelling-presentation",
+    "title": "Materials",
+    "section": "Sociotechnical Challenge Modelling Presentation",
+    "text": "Sociotechnical Challenge Modelling Presentation\nThe sociotechnical challenge modelling presentation provides a template to document the challenges identified and the countermeasures prioritised during the workshop. The presentation is available to download at the following link:\n\n Presentation (PowerPoint)",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Materials</span>"
+    ]
+  },
+  {
+    "objectID": "background.html",
+    "href": "background.html",
+    "title": "Background",
+    "section": "",
+    "text": "The Machine Learning-Enabled Care Pathway\nThe Machine Learning-Enabled Care Pathway outlines a high-level structure for using ML tools in health and social care. It consists of three stages:",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Background</span>"
+    ]
+  },
+  {
+    "objectID": "background.html#ml-enabled-care-pathway",
+    "href": "background.html#ml-enabled-care-pathway",
+    "title": "Background",
+    "section": "",
+    "text": "Figure 3.1: The Machine Learning-Enabled Care Pathway\n\n\n\n\nExample Use Cases\n\n\n\n\n\n\nThe ML-Enabled Care Pathway in Children’s Social Care\n\n\n\nIn a children’s social care agency, practitioners use a ML tool when prioritising referrals. When call screeners receive a referral, they gather information about the child and family and input those details into the ML tool. The ML tool then generates a risk score between 1 (low risk) and 10 (high risk). Using the risk score and other information known about the current allegation, the call screener decides whether to accept the case. Depending on the call screeners’ decision, the case is either screened-out or passed along to a case worker for further investigation.\n\n\n\n\n\n\n\n\nThe ML-Enabled Care Pathway in Health Care\n\n\n\nA US hospital system recently deployed a ML tool to predict which patients are at risk of developing sepsis. The ML tool analyses patient data, such as vital signs and lab results, to generate a risk score. When a patient’s risk score exceeds a certain threshold, the ML tool sends an alert to the patient’s care team. The care team then decides whether to intervene and provide additional care to the patient.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Background</span>"
+    ]
+  },
+  {
+    "objectID": "background.html#sociotechnical-challenges",
+    "href": "background.html#sociotechnical-challenges",
+    "title": "Background",
+    "section": "Sociotechnical Challenges",
+    "text": "Sociotechnical Challenges\nSociotechnical challenges are the consequence of interactions between technical and social factors as ML tools are put into routine use. These challenges represent mismatches between the organisation of care work and how a ML tool works.\nThrough our research, we have identified 10 different types of sociotechnical challenges for ML tools in health and social care. Each challenge is likely to arise at a different stage of the ML-Enabled Care Pathway (Figure 3.1).\nWe have distilled these challenges into separate concepts which indicate the stage at which the challenge is likely to arise, its title, a description, an example, and sensitising questions.\n\nGather Data Challenges\n\nChallenge 1: Data Inconsistencies\nData on which the ML tool makes predictions are inconsistent with the expected structure, type, or unit.\n\n\n\n\n\n\nExample\nA local authority uses a ML tool to identify risks among adult social care service users by analysing case notes. Different social workers write case notes at varying levels of detail and length, affecting the ML tool’s performance.\nQuestions\n\nIs there any variation in the way we collect data?\nWhat processes and procedures do we have in place that guide data gathering?\nWhat skills, techniques, and tools do we need to gather and prepare data into the required format?\n\n\n\n\n\n\nChallenge 2: Poor Environmental Conditions\nThe physical workplace environment in which the ML tool operates directly affects the quality of data it processes.\n\n\n\n\n\n\nExample\nA ML tool is used in a hospital to analyse images of patients’ eyes to detect disease. A technician takes a picture of a patient’s eye in a poorly lit room leading to a low quality image.\nQuestions\n\nDoes the ML tool use any data that is affected by environmental factors (e.g., lighting, temperature)?\nWhat aspects of our workplace environment may affect the data analysed by the ML tool?\n\n\n\n\n\n\nChallenge 3: Data Restrictions\nAccess to the data on which the ML tool generates predictions is restricted.\n\n\n\n\n\n\nExample\nA ML tool is used by a local authority to determine how likely older adults living in the community are to fall. But, due to the data protection concerns of service users, the ML tool cannot use factors such as age or gender to make predictions.\nQuestions\n\nWhat internal or external policies affect which input data we can use?\nAre we reluctant to share data with other groups or organisations? Are other groups or organisations reluctant to share data with us?\nWhat variables do we want the ML tool to use but currently cannot?\n\n\n\n\n\n\n\nInterpret Output Challenges\n\nChallenge 4: Mismatched Objectives\nThe objectives considered by stakeholders when making decisions differ from the variable predicted by the ML tool.\n\n\n\n\n\n\nExample\nCase workers prioritise short-term risk by screening-in referrals to a care agency if they consider a child to be at risk of abuse. The ML tool prioritises long-term risk by screening-in referrals if it predicts that the child will be re-referred to the care agency at some point in the future.\nQuestions\n\nWhat is the outcome that stakeholders consider when making care decisions?\nWhat is the outcome that the ML tool is trying to predict?\nWhat outcome do we want stakeholders to consider when making care decisions?\n\n\n\n\n\n\nChallenge 5: Hidden Predictors\nStakeholders rely on contextual information not captured in data to assess the validity of the ML tool’s predictions.\n\n\n\n\n\n\nExample\nA ML tool is used in a hospital to predict whether a patient is likely to have a successful surgery. Rather than only rely on the tool’s predictions when making a decision, surgeons also consider factors unrelated to patients’ conditions, such as their own workload.\nQuestions\n\nWhat factors do we consider when making care decisions?\nWhat factors (i.e., variables) are considered by the ML tool when making predictions?\nWhat happens if a person’s decision is different from the tool’s prediction? Who is accountable if things go wrong?\n\n\n\n\n\n\nChallenge 6: Decision Point Disconnect\nThe intended user group does not come in contact with the ML tool when making care decisions.\n\n\n\n\n\n\nExample\nA ML tool is used in a hospital to support decisions for whether a patient should undergo surgery. Yet, the clinicians who are the intended users of the ML tool make most of their decisions in the wards and rarely come in contact with a computer.\nQuestions\n\nWhere are the intended users of the ML tool when they make care decisions? Do they have easy access to a computer?\nHow are the outputs of the ML tool being disseminated to those making care decisions?\n\n\n\n\n\n\n\nInitiate Action Challenges\n\nChallenge 7: Insufficient Causal Information\nStakeholders attempt to use a ML tool to answer cause-and-effect questions for which it was not designed.\n\n\n\n\n\n\nExample\nSocial workers try to use the variables included in a ML tool to consider what interventions would most likely reduce a service user’s risk of falling. But, the ML tool was only designed to predict the probability that someone will fall and cannot answer the social workers’ question.\nQuestions\n\nWhat sort of cause-and-effect questions are we interested in?\nWas the ML tool designed to be able to answer those questions?\n\n\n\n\n\n\nChallenge 8: Value Conflicts\nUse of the ML tool reveals conflicting interpretations of organisational values among stakeholders.\n\n\n\n\n\n\nExample\nA ML tool is used in a hospital to identify individuals eligible for a preventive care programme. Different stakeholder groups in the hospital debate what amount of human control over the ML tool would reduce the risk of errors.\nQuestions\n\nWhat values and motivations are most at stake when using the ML tool?\nAre there disagreements or conflicts over these values and motivations?\nHow do we typically resolve value conflicts in our organisation?\n\n\n\n\n\n\n\nCross-cutting Challenges\n\nChallenge 9: Disrupted Workflows\nUse of the ML tool challenges existing workflows and lines of communication.\n\n\n\n\n\n\nExample\nA ML tool is used in a hospital to identify patients who may be at risk of sepsis. Clinicians traditionally relied on seeing and speaking with patients to make a diagnosis. Now, sepsis diagnoses are made without any patient interaction.\nQuestions\n\nIs there a specific process or workflow that must be followed when using the ML tool?\nHow does this workflow align with our existing care workflows?\nDo stakeholders have flexibility in deciding how they follow the tool’s workflow?\n\n\n\n\n\n\nChallenge 10: Limited Understanding\nStakeholders possess limited understandings of how the ML tool functions.\n\n\n\n\n\n\nExample\nA ML tool is used in a hospital to analyse X-ray images to identify lung cancer among patients. In some instances, the radiologists do not know why the ML tool flags an area in the image as abnormal tissue.\nQuestions\n\nWhat do different stakeholders know about the ML tool?\nWhat does each group need to know about the ML tool?\nDoes the interface provide any clues about how the ML tool functions?\nHow can we help stakeholders learn about the ML tool?\n\n\n\n\n\n\nChallenge 11: Additional Labour\nUse of the ML tool demands additional, previously unperformed work.\n\n\n\n\n\n\nExample\nA ML tool is used by a local authority to predict a child’s risk of maltreatment. To use the ML tool, social workers have to manually type in the child’s family information as an input for the tool to generate a prediction.\nQuestions\n\nWhat tasks are needed to prepare the data that is used by the ML tool to make predictions?\nWhat tasks are required to over-ride the tool’s predictions?\nAre the benefits of using the ML tool greater than the costs?\nAre there incentives in place for people to perform the necessary tasks?",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Background</span>"
+    ]
+  },
+  {
+    "objectID": "guidance.html",
+    "href": "guidance.html",
+    "title": "Process Guidance",
+    "section": "",
+    "text": "Activity 1: Challenge Identification\nObjective: Anticipate how sociotechnical challenges may arise.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Process Guidance</span>"
+    ]
+  },
+  {
+    "objectID": "guidance.html#input",
+    "href": "guidance.html#input",
+    "title": "Process Guidance",
+    "section": "Input",
+    "text": "Input\n\nAn understanding of the care pathway in which the ML tool is (or will be) used.\nThe Sociotechnical Challenge Cards.\nA piece of paper or digital document for constructing a Severity x Likelihood matrix.\nThe Sociotechnical Challenge Modelling worksheet.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Process Guidance</span>"
+    ]
+  },
+  {
+    "objectID": "guidance.html#steps",
+    "href": "guidance.html#steps",
+    "title": "Process Guidance",
+    "section": "Steps",
+    "text": "Steps\n\nCreate a Severity x Likelihood matrix on a piece of paper or digital document.\nDraw a card from the Sociotechnical Challenge deck.\nDiscuss the “sensitizing questions” on the card to consider how the challenge may arise in your own project.\nUsing a Severity x Likelihood matrix (Figure 5.1), plot the challenge card according to how severe the consequences would be if it occurred and how likely it is to occur.\n\n\n\n\n\n\n\nFigure 5.1: An example Severity x Likelihood matrix\n\n\n\n\nRepeat steps 2-4 for each challenge card.\nOpen up the Sociotechnical Challenge Modelling worksheet.\nDocument the challenges identified during previous steps within the worksheet.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Process Guidance</span>"
+    ]
+  },
+  {
+    "objectID": "guidance.html#output",
+    "href": "guidance.html#output",
+    "title": "Process Guidance",
+    "section": "Output",
+    "text": "Output\n\nWritten responses detailing potential challenges and their implications for your project.\nA prioritized set of sociotechnical challenges according to their severity and likelihood.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Process Guidance</span>"
+    ]
+  },
+  {
+    "objectID": "guidance.html#input-1",
+    "href": "guidance.html#input-1",
+    "title": "Process Guidance",
+    "section": "Input",
+    "text": "Input\n\nSociotechnical challenges identified in the previous activity.\nThe Sociotechnical Challenge Modelling worksheet.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Process Guidance</span>"
+    ]
+  },
+  {
+    "objectID": "guidance.html#steps-1",
+    "href": "guidance.html#steps-1",
+    "title": "Process Guidance",
+    "section": "Steps",
+    "text": "Steps\n\nReview the challenge to ensure a shared understanding and clarify any uncertainties.\nSplit into subgroups of 3-4 people and assign each subgroup to a challenge.\nReceive a Countermeasure Planning Worksheet.\nCreate a mitigation plan:\n\nWrite the challenge at the top of the worksheet.\nSet a timer for 8 minutes.\nGenerate eight distinct countermeasures (one per minute) for the selected challenge.\nPresent their ideas to the subgroup.\nSelect at least three promising countermeasures based on potential impact and feasibility.\nReview predefined countermeasures and discuss any additions or modifications.\n\nPresent proposed countermeasures to the larger group for feedback.\nDocument the countermeasures in the countermeasures within the Sociotechnical Challenge Modelling worksheet.\nAssign an owner to each countermeasure.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Process Guidance</span>"
+    ]
+  },
+  {
+    "objectID": "guidance.html#output-1",
+    "href": "guidance.html#output-1",
+    "title": "Process Guidance",
+    "section": "Output",
+    "text": "Output\nAn actionable mitigation plan for high-priority sociotechnical challenges.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Process Guidance</span>"
+    ]
+  }
+]

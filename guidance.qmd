@@ -1,0 +1,63 @@
+# Process Guidance {#process}
+
+This page presents guidance on how to perform sociotechnical challenge modelling.
+
+Sociotechnical challenge modelling involves two activities: Challenge Identification and Countermeasure Prioritization.
+
+# Activity 1: Challenge Identification {#challenge-identification}
+
+{{< fa bullseye >}} **Objective:** Anticipate how sociotechnical challenges may arise.
+
+## Input
+
+-   An understanding of the care pathway in which the ML tool is (or will be) used.
+-   The Sociotechnical Challenge Cards.
+-   A piece of paper or digital document for constructing a Severity x Likelihood matrix.
+-   The [Sociotechnical Challenge Modelling](https://docs.google.com/spreadsheets/d/1M3hX_1VXLLQJT7veiEFaZvGYAdR8TQ9o3juBkX2NbjI/edit?usp=sharing) worksheet.
+
+## Steps
+
+1.  Create a Severity x Likelihood matrix on a piece of paper or digital document.
+2.  Draw a card from the **Sociotechnical Challenge** deck.
+3.  Discuss the "sensitizing questions" on the card to consider how the challenge may arise in your own project.
+4.  Using a Severity x Likelihood matrix (@fig-SxLmatrix), plot the challenge card according to how severe the consequences would be if it occurred and how likely it is to occur.
+
+![An example Severity x Likelihood matrix](images/SxL-matrix.png){#fig-SxLmatrix width="500"}
+
+5.  Repeat steps 2-4 for each challenge card.
+6.  Open up the [Sociotechnical Challenge Modelling](https://docs.google.com/spreadsheets/d/1M3hX_1VXLLQJT7veiEFaZvGYAdR8TQ9o3juBkX2NbjI/edit?usp=sharing) worksheet.
+7.  Document the challenges identified during previous steps within the worksheet.
+
+## Output
+
+1.  Written responses detailing potential challenges and their implications for your project.
+2.  A prioritized set of sociotechnical challenges according to their severity and likelihood.
+
+# Activity 2: Countermeasure Planning {#countermeasure-prioritisation}
+
+{{< fa bullseye >}} **Objective:** Create a mitigation plan to address the prioritized sociotechnical challenges.
+
+## Input
+
+-   Sociotechnical challenges identified in the previous activity.
+-   The [Sociotechnical Challenge Modelling](https://docs.google.com/spreadsheets/d/1M3hX_1VXLLQJT7veiEFaZvGYAdR8TQ9o3juBkX2NbjI/edit?usp=sharing) worksheet.
+
+## Steps
+
+1.  Review the challenge to ensure a shared understanding and clarify any uncertainties.
+2.  Split into subgroups of 3-4 people and assign each subgroup to a challenge.
+3.  Receive a Countermeasure Planning Worksheet.
+4.  Create a mitigation plan:
+    a.  Write the challenge at the top of the worksheet.
+    b.  Set a timer for 8 minutes.
+    c.  Generate eight distinct countermeasures (one per minute) for the selected challenge.
+    d.  Present their ideas to the subgroup.
+    e.  Select at least three promising countermeasures based on potential impact and feasibility.
+    f.  Review predefined countermeasures and discuss any additions or modifications.
+5.  Present proposed countermeasures to the larger group for feedback.
+6.  Document the countermeasures in the countermeasures within the [Sociotechnical Challenge Modelling](https://docs.google.com/spreadsheets/d/1M3hX_1VXLLQJT7veiEFaZvGYAdR8TQ9o3juBkX2NbjI/edit?usp=sharing) worksheet.
+7.  Assign an owner to each countermeasure.
+
+## Output
+
+An actionable mitigation plan for high-priority sociotechnical challenges.

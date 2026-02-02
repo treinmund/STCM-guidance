@@ -1,0 +1,4 @@
+- source: project
+  quarto-pub:
+    - id: c39d7214-07f5-423e-b3e9-d2dc47899c8b
+      url: 'https://treinmund.quarto.pub/sociotechnical-challenge-modelling'

@@ -1,0 +1,25 @@
+# Introduction
+
+Sociotechnical challenge modelling is a co-design method for teams who plan to implement machine learning-enabled tools (*ML tools*) into health and social care pathways. It allows teams to anticipate how *sociotechnical challenges* may occur within their projects.
+
+Sociotechnical challenge modelling allows teams to answer two questions:
+
+1.  How may sociotechnical challenges arise in our current plan?
+
+2.  How will we mitigate these sociotechnical challenges?
+
+This document provides guidance on how to use sociotechnical challenge modelling to anticipate and address sociotechnical challenges.
+
+## Interested to learn more?
+
+{{< fa graduation-cap >}} Read the research:
+
+Tyler Reinmund, Lars Kunze, and Marina Denise Jirotka. 2026. Sociotechnical Challenge Modeling: A Design Method for Responsible AI in Healthcare and Social Welfare. In *Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems (CHI ’26), April 13– 17, 2026, Barcelona, Spain.* ACM, New York, NY, USA, 20 pages. <https://doi.org/10.1145/3772318.3790547>
+
+Tyler Reinmund, Lars Kunze, and Marina Jirotka. 2026. *Sociotechnical Challenges of Machine Learning in Healthcare and Social Welfare.* arXiv:2601.11417 \[Preprint\]. <https://arxiv.org/abs/2601.11417>
+
+{{< fa paper-plane >}} Contact us: [tyler.reinmund\@jesus.ox.ac.uk](mailto:tyler.reinmund@jesus.ox.ac.uk)
+
+## Cite this document:
+
+Reinmund, Tyler. 2024. Sociotechnical Challenge Modelling. <https://treinmund.quarto.pub/sociotechnical-challenge-modelling/>
