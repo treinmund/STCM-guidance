@@ -4,3 +4,24 @@
 .Ruserdata
 
 /.quarto/
+
+# Quarto / Bookdown / Site output
+_site/
+_site_libs/
+_cache/
+_render/
+_quarto.yml.user
+
+# Temporary files
+*.utf8.md
+*.knit.md
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Text
+ExtraText.Rmd
